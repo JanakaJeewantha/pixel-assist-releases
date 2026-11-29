@@ -1,8 +1,8 @@
 {
-  "version": "2.8.3",
-  "app_update": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.3/app-update.zip", "sha256": "ca5da790ae56b3de46a3737dd9b0794457d334c322eccbba0b3838bbedcdeaca", "size_bytes": 1484020 } ] },
-  "cuda": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.3/payload-dml.zip", "sha256": "17c8f6b41a9a6054897aa30dbcd0e2175d039cedbab8af374ad1883c6336118f", "size_bytes": 263894342 } ] },
-  "dml":  { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.3/payload-dml.zip", "sha256": "17c8f6b41a9a6054897aa30dbcd0e2175d039cedbab8af374ad1883c6336118f", "size_bytes": 263894342 } ] },
+  "version": "2.8.4",
+  "app_update": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.4/app-update.zip", "sha256": "9e48d8d9ce6950ab55a40b092613556885a25ffb0f80378d008952f5a65a52f2", "size_bytes": 1509454 } ] },
+  "cuda": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.4/payload-dml.zip", "sha256": "4cb9987403c8fac908a59450249a015a41de9b108abd5c8f608ae2b9a78ed19e", "size_bytes": 263919776 } ] },
+  "dml":  { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.4/payload-dml.zip", "sha256": "4cb9987403c8fac908a59450249a015a41de9b108abd5c8f608ae2b9a78ed19e", "size_bytes": 263919776 } ] },
   "inapp_runtime": {
     "version": "rt-1",
     "parts": [
@@ -11,8 +11,8 @@
     ]
   },
   "loader": {
-    "version": "2.8.3",
-    "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.3/PixelAssistSetup.exe",
-    "sha256": "985897fde6ff6e0465df54c32ab56cfb9198f5d8153c385eba11b37de8860dda"
+    "version": "2.8.4",
+    "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.4/PixelAssistSetup.exe",
+    "sha256": "ea1fdafc19f54abbc0d767cf0af5b5cffbf977e41caf50099274d171d9300d90"
   }
 }
