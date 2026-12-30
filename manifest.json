@@ -1,8 +1,8 @@
 {
-  "version": "2.8.4",
-  "app_update": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.4/app-update.zip", "sha256": "9e48d8d9ce6950ab55a40b092613556885a25ffb0f80378d008952f5a65a52f2", "size_bytes": 1509454 } ] },
-  "cuda": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.4/payload-dml.zip", "sha256": "4cb9987403c8fac908a59450249a015a41de9b108abd5c8f608ae2b9a78ed19e", "size_bytes": 263919776 } ] },
-  "dml":  { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.4/payload-dml.zip", "sha256": "4cb9987403c8fac908a59450249a015a41de9b108abd5c8f608ae2b9a78ed19e", "size_bytes": 263919776 } ] },
+  "version": "2.8.5",
+  "app_update": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.5/app-update.zip", "sha256": "67fab5abf1607e05bf3e9b4a309b3de21a82670c6bba74348935cd1463af8d1b", "size_bytes": 1510447 } ] },
+  "cuda": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.5/payload-dml.zip", "sha256": "1de11c84f5d3c2fdc8d72f9e37841f753d70f6bd56e2bb613d4a4ba2fc891fb3", "size_bytes": 263920769 } ] },
+  "dml":  { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.5/payload-dml.zip", "sha256": "1de11c84f5d3c2fdc8d72f9e37841f753d70f6bd56e2bb613d4a4ba2fc891fb3", "size_bytes": 263920769 } ] },
   "inapp_runtime": {
     "version": "rt-1",
     "parts": [
@@ -11,8 +11,8 @@
     ]
   },
   "loader": {
-    "version": "2.8.4",
-    "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.4/PixelAssistSetup.exe",
-    "sha256": "ea1fdafc19f54abbc0d767cf0af5b5cffbf977e41caf50099274d171d9300d90"
+    "version": "2.8.5",
+    "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.5/PixelAssistSetup.exe",
+    "sha256": "0facf5e3a0bd7f69d44c5afbb81000c2dc5d49477158077033a4b687876c314c"
   }
 }
