@@ -1,8 +1,8 @@
 {
-  "version": "2.8.5",
-  "app_update": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.5/app-update.zip", "sha256": "67fab5abf1607e05bf3e9b4a309b3de21a82670c6bba74348935cd1463af8d1b", "size_bytes": 1510447 } ] },
-  "cuda": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.5/payload-dml.zip", "sha256": "1de11c84f5d3c2fdc8d72f9e37841f753d70f6bd56e2bb613d4a4ba2fc891fb3", "size_bytes": 263920769 } ] },
-  "dml":  { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.5/payload-dml.zip", "sha256": "1de11c84f5d3c2fdc8d72f9e37841f753d70f6bd56e2bb613d4a4ba2fc891fb3", "size_bytes": 263920769 } ] },
+  "version": "2.8.6",
+  "app_update": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.6/app-update.zip", "sha256": "7bef9c69672fa16ffdee37b488de15b9574ad1e81bf52d95c7aba94c1f214a7c", "size_bytes": 1510619 } ] },
+  "cuda": { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.6/payload-dml.zip", "sha256": "75fddb636cb6eb1fd8358e708666dccaf7a3793ed9d70bde231987375e990b94", "size_bytes": 263920941 } ] },
+  "dml":  { "parts": [ { "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.6/payload-dml.zip", "sha256": "75fddb636cb6eb1fd8358e708666dccaf7a3793ed9d70bde231987375e990b94", "size_bytes": 263920941 } ] },
   "inapp_runtime": {
     "version": "rt-1",
     "parts": [
@@ -11,8 +11,8 @@
     ]
   },
   "loader": {
-    "version": "2.8.5",
-    "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.5/PixelAssistSetup.exe",
-    "sha256": "0facf5e3a0bd7f69d44c5afbb81000c2dc5d49477158077033a4b687876c314c"
+    "version": "2.8.6",
+    "url": "https://github.com/JanakaJeewantha/pixel-assist-releases/releases/download/v2.8.6/PixelAssistSetup.exe",
+    "sha256": "4ef17089a73f7c9223a03da52065a848fe577cab5c86134e392bd30e3ebd2136"
   }
 }
